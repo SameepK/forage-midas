@@ -39,7 +39,5 @@ public class TransactionListener {
         userRepository.save(sender);
         userRepository.save(recipient);
         transactionRepository.save(new TransactionRecord(sender, recipient, transaction.getAmount(), incentiveAmount));
-        UserRecord wilbur = userRepository.findByName("wilbur");
-        if (wilbur != null) System.out.println("WILBUR: " + wilbur.getBalance());
     }
 }
